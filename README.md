@@ -7,9 +7,7 @@
 
 ---
 
-## 📸 Screenshots
-
-> *Place your UI screenshots inside `docs/screenshots/` to display them below.*
+## Functionality
 
 ### Item & Container Catalog
 Manage products and packaging containers with unit weights, outer dimensions, inner capacity limits, and one-click Excel templates.
