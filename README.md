@@ -1,32 +1,52 @@
-# React + TypeScript + Vite
+# 🚚 FreightArt — Supply Chain & Recursive Cargo Packing
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> **Manage. Pack. Deliver.**  
+> A modern web application for organizing supply chain catalogs, packing nested cargo containers (`Product → Box → Pallet → Bulk`), managing fleet vehicles, and tracking multi-tier shipments.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** `https://someone-is-here.github.io/Freight-Art/`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📸 Screenshots
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> *Place your UI screenshots inside `docs/screenshots/` to display them below.*
 
-## Expanding the Oxlint configuration
+### Item & Container Catalog
+Manage products and packaging containers with unit weights, outer dimensions, inner capacity limits, and one-click Excel templates.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+### Supply Chain Locations & Fleet
+Configure factories, regional warehouses, and retail stores alongside your delivery truck fleet.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+### Cargo & Recursive Packing
+Scope operations to a specific facility, create product batches or containers, pack items into boxes and pallets, and inspect live rolled-up weights and volumes.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Shipments & Truck Manifests
+Dispatch trucks across supply chain routes with real-time payload and volume utilization bars, inspect collapsible cargo trees, and view highlighted **Most Consolidated Items (`★ MCI`)**.
+
+---
+
+## ✨ Key Features
+
+- **📦 Recursive Container Packing:** Nest products inside boxes, boxes onto pallets, and pallets into bulk loads with automatic weight (`kg`) and volume (`m³`) rollups.
+- **🛡️ Smart Capacity & Route Checks:** Prevents overloading containers or trucks, blocks cross-location packing, and automatically updates locations for all nested items upon delivery.
+- **★ Most Consolidated Item (`MCI`) Highlighting:** Automatically identifies and highlights the highest consolidated containers or standalone products sharing a uniform route inside every truck manifest.
+- **📊 Excel (`.xlsx`) Templates & Bulk Import:** Download ready-to-use Excel templates with built-in dropdown lists and bulk-import catalogs, locations, trucks, or pre-nested cargo hierarchies.
+- **📍 Facility-Scoped Workspace:** Filter creation, packing, and inventory trees by a single facility or view your entire supply chain at once.
+
+---
+
+## 🚀 Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/someone-is-here/Freight-Art.git
+   cd freight_art
+   ```
+
+2. **Install dependencies and start the app:**
+   ```bash
+   npm install
+   npm run dev
+   ```
+
+3. Open **`http://localhost:5173`** in your browser.
